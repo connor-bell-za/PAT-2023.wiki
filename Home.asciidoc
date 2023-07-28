@@ -13,7 +13,7 @@ PAT differs from subject to subject.
 
 ## Screenshots 
 ### Weather
-<img src="Weather.PNG" width="245" height="164"> <img src="Overcast Clouds.PNG" width="245" height="164"> <img src="Clear Sky.PNG" width="245" height="164">
+ <img src="Overcast Clouds.PNG" width="245" height="164"> <img src="Clear Sky.PNG" width="245" height="164">
 - View current and forecasted weather for a specific location.
 
 ### Climate Action & News 
