@@ -18,6 +18,9 @@ The climate discussion is provided by ```OpenAI```
 - View the percentage increase or decrease in data from 2010 to 2022. 
 
 ### Other Cool Features
+<img src="https://github.com/connor-bell-za/PAT-2023/blob/528666f2e94a2cf7b11bfee3172edc91f5946e7b/C1.png" width="245" height="164"> <img src="https://github.com/connor-bell-za/PAT-2023/blob/528666f2e94a2cf7b11bfee3172edc91f5946e7b/C2.png" width="245" height="164"> 
+<img src="https://github.com/connor-bell-za/PAT-2023/blob/528666f2e94a2cf7b11bfee3172edc91f5946e7b/C3.png" width="245" height="164"> 
+
 - Customise the colour of the graphs, to whatever you want!
 - Export and Print the data and data graph. 
 
