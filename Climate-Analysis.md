@@ -1,4 +1,4 @@
-<img src="https://github.com/connor-bell-za/PAT-2023/blob/f4863b43a34ad694788fd61d8c15e670d3a495bf/Climate.PNG" width="465" height="303"> <img src="https://github.com/connor-bell-za/PAT-2023/blob/f4863b43a34ad694788fd61d8c15e670d3a495bf/Climate%20Graph.PNG" width="465" height="303"> 
+<img src="https://github.com/connor-bell-za/PAT-2023/blob/f4863b43a34ad694788fd61d8c15e670d3a495bf/Climate.PNG" width="445" height="283"> <img src="https://github.com/connor-bell-za/PAT-2023/blob/f4863b43a34ad694788fd61d8c15e670d3a495bf/Climate%20Graph.PNG" width="445" height="283"> 
 
 Climate data is provided by the database ```PATDB.mdb```
 
