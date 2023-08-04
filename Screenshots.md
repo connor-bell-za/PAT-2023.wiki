@@ -1,8 +1,7 @@
-## Screenshots
 Images showing the various screens of the application, what they do and how they look. 
 
 ### Weather
-<img src="Weather.PNG" width="245" height="164"> <img src="Overcast Clouds.PNG" width="245" height="164"> <img src="Clear Sky.PNG" width="245" height="164">
+<img src="[Weather.PNG](https://jeppeboysco-my.sharepoint.com/:i:/g/personal/cbell_jeppeboys_co_za/ES5-4pBtYcRJgHOXAJxPGtoBiXaFfzsVHNN1FDRQgkjqJg?e=QgqQNH)" width="245" height="164"> <img src="Overcast Clouds.PNG" width="245" height="164"> <img src="Clear Sky.PNG" width="245" height="164">
 - View current and forecasted weather for a specific location.
 
 ### Climate Action & News 
