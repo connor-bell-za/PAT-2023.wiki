@@ -1,7 +1,7 @@
 Images showing the various screens of the application, what they do and how they look. 
 
 ### Weather
-<img src="/PAT-2023/main/Weather.PNG" width="245" height="164"> <img src="Overcast Clouds.PNG" width="245" height="164"> <img src="Clear Sky.PNG" width="245" height="164">
+<img src="PAT-2023/Weather.PNG" width="245" height="164"> <img src="Overcast Clouds.PNG" width="245" height="164"> <img src="Clear Sky.PNG" width="245" height="164">
 - View current and forecasted weather for a specific location.
 
 ### Climate Action & News 
